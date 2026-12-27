@@ -105,8 +105,8 @@ export const secondaryFeatures: SecondaryFeature[] = [
   },
   {
     icon: "M13 2 3 14h9l-1 10 10-12h-9l1-10z",
-    title: "Live in minutes",
+    title: "Test first, then go live",
     description:
-      "A guided setup gets you a local number in minutes — or keep your number and forward calls to it. Then hear your agent take a test call right from your browser.",
+      "A guided setup gets you a local number and a test call right from your browser. When you're ready for customers, activate a plan, then forward calls from the number you already have.",
   },
 ];

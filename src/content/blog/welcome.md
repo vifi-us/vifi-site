@@ -2,6 +2,7 @@
 title: "Introducing ViFi: Answer Every Call, Know Every Conversation"
 description: "ViFi is an AI phone assistant that answers your calls and recaps every conversation. Here's what we're building and why it matters."
 publishedAt: 2026-03-11
+updatedAt: 2026-12-27
 tags: ["announcement"]
 ---
 
@@ -30,4 +31,6 @@ If your phone is a revenue tool and you can't always be there to answer it, ViFi
 
 ## Try it today
 
-ViFi is now live. <a href="https://app.vifi.us/register" data-cta="blog-welcome-inline">Start your free trial</a> and your agent can be answering calls in minutes.
+ViFi is now live. <a href="https://app.vifi.us/register" data-cta="blog-welcome-inline">Start your free trial</a>, verify your mobile number by text, and follow the Setup Guide.
+
+Test your agent first, from your browser or up to three approved phones. The trial doesn't answer other callers or transfer calls to a person, so leave your business line as it is. When you're ready for customer calls, activate a paid plan, then forward your number to ViFi.
