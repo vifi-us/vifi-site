@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 description: "How ViFi collects, uses, shares, and retains personal information for its website and communications platform."
-effectiveDate: 2026-10-04
+effectiveDate: 2026-12-27
 ---
 
 ViFi LLC ("ViFi," "we," "our," or "us") operates `vifi.us` and provides
@@ -40,9 +40,8 @@ We may collect the following categories of information:
   subscription-related identifiers, and usage records;
 - device, browser, and website usage data, including cookies and similar
   technologies;
-- mobile app data, such as push notification tokens, device names, and
-  microphone audio from test calls you place in the app, as described in
-  [Mobile Apps](#mobile-apps);
+- mobile app data, such as push notification tokens and microphone audio from
+  test calls you place in the app, as described in [Mobile Apps](#mobile-apps);
 - integration, audit, and operational data, such as connected-service metadata,
   webhook payloads, and troubleshooting logs.
 
@@ -95,6 +94,24 @@ consent; this information will not be shared with any third parties. No mobile
 information will be shared with third parties or affiliates for marketing or
 promotional purposes. Information sharing with subcontractors that support our
 services, such as customer service providers, is permitted.
+
+### AI providers
+
+ViFi's voice agent and its summaries use artificial intelligence services from
+other companies. To answer a call, including a test call, and to prepare what
+you see afterward, we share the caller's voice, the conversation text, and the
+business information the agent needs with these providers:
+
+- **LiveKit** connects the call and routes audio and text to the other
+  providers;
+- **Deepgram** turns speech into text;
+- **OpenAI** writes the agent's replies, call summaries, and caller details, and
+  processes knowledge-base text so that the agent can search it;
+- **Cartesia** or **ElevenLabs** turns the agent's replies into speech.
+
+They process this information on our behalf to provide their services to ViFi.
+The apps ask for your permission before your first test call. If you do not
+agree, the test call does not start and your voice is not sent.
 
 ## SMS and Mobile Communications
 
@@ -221,7 +238,7 @@ do not create or use it.
 
 Our website honors the Global Privacy Control signal: if your browser sends
 it, we do not load analytics for your visit. To opt out of analytics another
-way, or to request deletion of analytics data about you, email <!--email_off-->hello@vifi.us<!--/email_off-->.
+way, or to request deletion of analytics data about you, email <!--email_off-->support@vifi.us<!--/email_off-->.
 
 ## Mobile Apps
 
@@ -231,8 +248,11 @@ describes what is specific to the apps.
 
 ### Information the apps collect
 
-- **Account information.** Your name, email address, and, if you add one, your
-  mobile number.
+- **Account information.** Your name, email address, and personal mobile number.
+  You can sign in, look around, and accept invitations without a mobile number.
+  A verified number is required before you create a business, start calling or
+  messaging services, or place a test call. We use it to confirm who owns the
+  account and to help prevent abuse.
 - **Sign in with Apple and Google.** If you choose **Continue with Apple**
   (iPhone) or **Continue with Google**, Apple or Google confirms who you are
   and gives us your name, your email address, and an account identifier. If you
@@ -241,12 +261,11 @@ describes what is specific to the apps.
   Sign in with Apple we keep an encrypted token so that we can revoke ViFi's
   access when you delete your account. We never receive your Apple or Google
   password.
-- **Push notification tokens and device names.** If you allow notifications,
+- **Push notification tokens.** If you allow notifications,
   your phone's operating system gives the app a push token from Apple Push
   Notification service or Firebase Cloud Messaging. The app sends us that
-  token with the device platform, the app version, and the device's name, which
-  can include your name if you set it that way. We use them to send the
-  notifications you choose and to tell your devices apart.
+  token with the device platform and the app version. We use them to send the
+  notifications you choose.
   Notification text, such as a caller's name or the first sentence of a call
   summary, passes through Apple's or Google's push service to reach your
   device. We delete a device's token when you sign out of the app on that
@@ -256,7 +275,8 @@ describes what is specific to the apps.
   They use the microphone only while a test call you started is in progress,
   including if you switch to another app during the call, and at no other
   time. Your voice is streamed to ViFi and handled like a call to your ViFi
-  number: the test call appears in your business's call history with a
+  number, including by the [AI providers](#ai-providers) listed above: the test
+  call appears in your business's call history with a
   transcript and a summary, and with a recording if call recording is on.
 - **Content you add.** Business settings, knowledge-base articles, files you
   choose to upload (such as documents or images), notes, approved and blocked
@@ -347,7 +367,7 @@ applicable.
 
 You can delete your account yourself in the ViFi apps or at
 `app.vifi.us/account`; see [Deleting your account](#deleting-your-account).
-To submit a privacy request, email <!--email_off-->hello@vifi.us<!--/email_off-->. We
+To submit a privacy request, email <!--email_off-->support@vifi.us<!--/email_off-->. We
 may need to verify your request before responding.
 
 ## International Transfers
@@ -374,4 +394,4 @@ changes, we will post the updated version here and update the effective date.
 
 ## Contact
 
-Questions about this Policy can be sent to <!--email_off-->hello@vifi.us<!--/email_off-->.
+Questions about this Policy can be sent to <!--email_off-->support@vifi.us<!--/email_off-->.
