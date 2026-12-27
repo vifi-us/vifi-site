@@ -31,7 +31,7 @@ export const spotlights: FeatureSpotlightData[] = [
       "The moment a call ends, you get the whole story: what the caller wanted, what was said, and what to do next. Call back ready and win the job. No voicemail to replay, no guessing.",
     bullets: [
       "A summary, the caller's intent, and action items for every call",
-      "Full word-for-word transcript, with optional recording",
+      "Full word-for-word transcript, plus a recording you can turn off",
       "An instant recap by email the moment the call ends",
       "How the call went: sentiment on every conversation",
     ],
@@ -46,7 +46,7 @@ export const spotlights: FeatureSpotlightData[] = [
       "Add Q&A articles, upload documents, or point it at your website",
       "Trains itself at setup from your website and Google Business listing",
       "Unanswered topics show what callers asked that it couldn't answer",
-      "Built-in guardrails: it never invents prices or hours",
+      "Built-in instructions not to guess: if it doesn't have a price or an hour, it's told to say so",
     ],
     icon: "M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z",
   },
@@ -81,7 +81,7 @@ export const secondaryFeatures: SecondaryFeature[] = [
   },
   {
     icon: "M3 3v18h18 M18 17V9 M13 17V5 M8 17v-3",
-    title: "Call analytics",
+    title: "Call analytics (beta)",
     description:
       "Call volume, answered versus missed, sentiment, and top topics. See when your phone is busiest and what callers actually ask about.",
   },
@@ -101,7 +101,7 @@ export const secondaryFeatures: SecondaryFeature[] = [
     icon: "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1 1 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",
     title: "Built for teams",
     description:
-      "Invite teammates with admin, member, or viewer roles. Every change is tracked in an audit log. Sign in with Google, with MFA available.",
+      "Invite teammates with admin, member, or viewer roles. An audit log shows who changed what, and when. Sign in with Google or Apple, with two-factor sign-in available.",
   },
   {
     icon: "M13 2 3 14h9l-1 10 10-12h-9l1-10z",

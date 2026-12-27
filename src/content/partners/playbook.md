@@ -45,9 +45,11 @@ Keep it concrete. Say these, in this order:
    business.
 2. It captures what the caller needs: who they are, what they want, when,
    and how to reach them. It can answer questions from the business's
-   knowledge base, take messages, and send texts.
-3. The owner gets a recap after every call: a short summary, the transcript,
-   and a recording, by email and text.
+   knowledge base and take messages. If a caller asks for something in writing,
+   it can send one fixed follow-up text once they agree. It cannot write its
+   own texts or send links.
+3. The owner gets a recap after every call: a summary and transcript by
+   email, a short recap by text, or both. Recordings are in the dashboard.
 4. It remembers repeat callers, so the second call picks up where the first
    left off.
 5. Setup is call forwarding from the existing number. The business keeps its
