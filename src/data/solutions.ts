@@ -1,3 +1,5 @@
+import { bookingCalendars, bookingChanges, bookingSchedulers } from "./booking";
+
 export interface Solution {
   slug: string;
   industry: string;
@@ -7,6 +9,12 @@ export interface Solution {
     title: string;
     description: string;
   }[];
+  /** Appointment booking (beta) copy for this industry; see booking.ts. */
+  booking: {
+    title: string;
+    description: string;
+    bullets: string[];
+  };
   relevantFeatures: string[];
   searchTitle?: string;
   searchDescription?: string;
@@ -49,6 +57,18 @@ export const solutions: Solution[] = [
           "Without details, you spend the first few minutes of every callback figuring out what the customer needs instead of booking the job.",
       },
     ],
+    booking: {
+      title: "Let callers book the visit on the phone",
+      description:
+        "Choose the jobs callers can book, such as estimates or maintenance visits. ViFi offers open times, can take the service address, reads it all back, and books only when the caller says yes.",
+      bullets: [
+        "Asks for the address when the service is at the caller's location",
+        "Add buffers before and after a job for travel and cleanup",
+        bookingChanges,
+        bookingCalendars,
+        bookingSchedulers,
+      ],
+    },
     relevantFeatures: [
       "Post-Call Briefings",
       "Instant Notifications",
@@ -144,6 +164,18 @@ export const solutions: Solution[] = [
           "A vague voicemail rarely tells the team which system is affected, what changed, or how quickly the caller needs a response.",
       },
     ],
+    booking: {
+      title: "Book maintenance visits while your techs are working",
+      description:
+        "Let callers book the visits you choose, such as tune-ups or replacement estimates. ViFi offers open times, can take the service address, and books only when the caller says yes. For anything you leave off the list, it can take a message.",
+      bullets: [
+        "Cap bookings per day so peak season stays manageable",
+        "Add buffers before and after a visit for travel and cleanup",
+        bookingChanges,
+        bookingCalendars,
+        bookingSchedulers,
+      ],
+    },
     relevantFeatures: [
       "Post-Call Briefings",
       "Instant Notifications",
@@ -239,6 +271,18 @@ export const solutions: Solution[] = [
           "Without a structured intake, the team has to rediscover the address, issue, and timing before it can decide what to do.",
       },
     ],
+    booking: {
+      title: "Book the routine jobs without stopping work",
+      description:
+        "Let callers book the jobs you choose, such as drain cleaning or a project estimate. ViFi offers open times, can take the service address, and books only when the caller says yes. For anything you leave off the list, it can take a message.",
+      bullets: [
+        "Set the minimum notice you need before a job",
+        "Add buffers before and after a job for travel and cleanup",
+        bookingChanges,
+        bookingCalendars,
+        bookingSchedulers,
+      ],
+    },
     relevantFeatures: [
       "Post-Call Briefings",
       "Instant Notifications",
@@ -334,6 +378,18 @@ export const solutions: Solution[] = [
           "A vague message about a panel, charger, or lighting project leaves the estimator without the context needed for a useful callback.",
       },
     ],
+    booking: {
+      title: "Book estimates while you're on the job",
+      description:
+        "Let callers book the visits you choose, such as an EV charger or panel upgrade estimate. ViFi offers open times, can take the service address, and books only when the caller says yes. Leave safety concerns off the list so your team handles them.",
+      bullets: [
+        "Asks for the address when the service is at the caller's location",
+        "Set minimum notice, bookings per day, and days off",
+        bookingChanges,
+        bookingCalendars,
+        bookingSchedulers,
+      ],
+    },
     relevantFeatures: [
       "Post-Call Briefings",
       "Full Transcripts",
@@ -429,6 +485,18 @@ export const solutions: Solution[] = [
           "When staff take messages by hand, details get missed or garbled. There's no dependable record of what was actually said.",
       },
     ],
+    booking: {
+      title: "Let patients book routine visits by phone",
+      description:
+        "Choose the visit types patients can book. ViFi offers open times, reads the request back, and books only when the patient says yes, so the front desk can stay with the people in the room.",
+      bullets: [
+        "Offers only the visit types you add",
+        "Set minimum notice, bookings per day, and days off",
+        bookingChanges,
+        bookingCalendars,
+        bookingSchedulers,
+      ],
+    },
     relevantFeatures: [
       "Post-Call Briefings",
       "Full Transcripts",
@@ -459,6 +527,18 @@ export const solutions: Solution[] = [
           "Without a transcript or recording, attorneys rely on secondhand notes that may miss critical details about the prospective case.",
       },
     ],
+    booking: {
+      title: "Book consultations during the first call",
+      description:
+        "Let prospective clients pick a consultation time while they're still on the phone. ViFi offers open times, reads the details back, and books only when the caller says yes.",
+      bullets: [
+        "Add attorneys and choose which consultations each one takes",
+        "Video consultations can include a Google Meet or Microsoft Teams link, with a Google Workspace or Microsoft work account",
+        bookingChanges,
+        bookingCalendars,
+        bookingSchedulers,
+      ],
+    },
     relevantFeatures: [
       "Post-Call Briefings",
       "Full Transcripts",
@@ -489,6 +569,18 @@ export const solutions: Solution[] = [
           "With dozens of active leads, you can't remember every conversation. Details slip through the cracks and deals fall apart.",
       },
     ],
+    booking: {
+      title: "Book the next meeting while you're at a showing",
+      description:
+        "Let callers book buyer consultations, listing appointments, or whatever else you offer. ViFi checks your calendar, offers open times, and books only when the caller says yes.",
+      bullets: [
+        "Anything already on your connected Google or Outlook calendar counts as busy",
+        "Add buffers before and after an appointment for driving",
+        bookingChanges,
+        bookingCalendars,
+        bookingSchedulers,
+      ],
+    },
     relevantFeatures: [
       "Instant Notifications",
       "Post-Call Briefings",

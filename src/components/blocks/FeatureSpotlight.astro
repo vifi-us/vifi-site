@@ -1,18 +1,29 @@
 ---
 // Two-column marquee for /features: tint icon square, mono eyebrow, accent
 // heading and muted description on one side; the bullets as check rows inside
-// a hard-shadow .card on the other. `reverse` swaps the columns on sm+.
+// a hard-shadow .card on the other. `reverse` swaps the columns on sm+, `beta` adds
+// a pill beside the eyebrow, and `link` adds a text link under the description.
 interface Props {
   eyebrow: string;
   title: string;
   description: string;
   bullets: string[];
   icon: string;
+  beta?: boolean;
+  link?: { label: string; href: string };
   reverse?: boolean;
 }
 
-const { eyebrow, title, description, bullets, icon, reverse = false } =
-  Astro.props;
+const {
+  eyebrow,
+  title,
+  description,
+  bullets,
+  icon,
+  beta = false,
+  link,
+  reverse = false,
+} = Astro.props;
 ---
 
 <section class="pb-16 sm:pb-24">
@@ -36,13 +47,26 @@ const { eyebrow, title, description, bullets, icon, reverse = false } =
             <path d={icon} />
           </svg>
         </div>
-        <p class="eyebrow mb-3"><i></i> {eyebrow}</p>
+        <div class="mb-3 flex flex-wrap items-center gap-3">
+          <p class="eyebrow"><i></i> {eyebrow}</p>
+          {beta && <span class="pill">Beta</span>}
+        </div>
         <h2 class="mb-4 text-[32px] lg:text-[40px]">{title}</h2>
         <p
           class="text-[17px] leading-[27px] text-muted lg:text-lg lg:leading-[29px]"
         >
           {description}
         </p>
+        {
+          link && (
+            <p class="mt-5">
+              <a class="text-link" href={link.href}>
+                {link.label}
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14 M13 6l6 6-6 6"></path></svg>
+              </a>
+            </p>
+          )
+        }
       </div>
 
       <div class:list={["card p-6 sm:p-7 lg:p-8", reverse && "sm:order-1"]}>
