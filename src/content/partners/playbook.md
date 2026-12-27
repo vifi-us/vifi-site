@@ -3,7 +3,7 @@ title: "How to sell ViFi"
 description: "The partner playbook: who buys ViFi, the pitch that works, the demo that closes, and the objections you will hear."
 eyebrow: "Partner playbook"
 order: 1
-updatedAt: 2026-09-14
+updatedAt: 2026-12-27
 ---
 
 ## The one-sentence pitch
@@ -50,8 +50,13 @@ Keep it concrete. Say these, in this order:
    and a recording, by email and text.
 4. It remembers repeat callers, so the second call picks up where the first
    left off.
-5. Setup is call forwarding from the existing number. The business keeps its
-   number and callers notice nothing. Most owners are live in minutes.
+5. The business keeps its number. The owner tests the agent first, then
+   activates a paid plan, then forwards calls from the existing number.
+
+Be clear about the trial. It only answers calls from up to three phone numbers
+the owner approves, and it cannot transfer a caller to a person. Tell owners not
+to forward their business line until their paid plan is active. They will also
+need to verify a mobile number by text to create their business.
 
 Everything above is on [vifi.us/features](/features) and
 [how it works](/how-it-works). Do not promise anything that is not there.
@@ -103,9 +108,10 @@ Answering services with humans typically cost several times more per month
 and read from scripts. The Starter plan is $49, and through your link the
 first month is half that.
 
-**"I don't have time to set this up."** Forwarding takes two minutes. The
-setup wizard asks about the business in plain language. They can start with
-just the greeting and the knowledge base and add more later.
+**"I don't have time to set this up."** The Setup Guide asks about the business
+in plain language. They can start with just the greeting and the knowledge
+base, make a test call, and add more later. Nothing changes for their customers
+until they activate a plan, then forward their calls.
 
 **"What if it says something wrong?"** The agent only knows what the owner
 tells it, and every call comes with a transcript, so the owner sees exactly

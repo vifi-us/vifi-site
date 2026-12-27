@@ -202,7 +202,7 @@ export const solutions: Solution[] = [
       {
         question: "Can ViFi answer only when the HVAC office is busy?",
         answer:
-          "Yes. You control call forwarding, so ViFi can cover overflow, after-hours periods, or a dedicated line without replacing the number customers already know.",
+          "Yes. After you test your agent and activate a paid plan, you control call forwarding, so ViFi can cover overflow, after-hours periods, or a dedicated line without replacing the number customers already know.",
       },
       {
         question: "How should an HVAC business handle urgent or safety-related calls?",
@@ -297,7 +297,7 @@ export const solutions: Solution[] = [
       {
         question: "Can a plumbing company keep its current phone number?",
         answer:
-          "Yes. The business can forward calls to ViFi for overflow, after-hours coverage, or another controlled call path while keeping its established number.",
+          "Yes. After testing the agent and activating a paid plan, the business can forward calls to ViFi for overflow, after-hours coverage, or another controlled call path while keeping its established number.",
       },
       {
         question: "Does ViFi diagnose plumbing problems or quote work?",
@@ -397,7 +397,7 @@ export const solutions: Solution[] = [
       {
         question: "Can an electrical company use ViFi only after hours?",
         answer:
-          "Yes. You control how calls are forwarded, so the assistant can cover after-hours, overflow, or a dedicated line while the normal office workflow remains in place.",
+          "Yes. After you test your agent and activate a paid plan, you control how calls are forwarded, so the assistant can cover after-hours, overflow, or a dedicated line while the normal office workflow remains in place.",
       },
       {
         question: "What information is available after an electrical service call?",
@@ -493,7 +493,7 @@ export const solutions: Solution[] = [
       "Instant Notifications",
       "Post-Call Briefings",
       "Full Transcripts",
-      "Ready in Minutes",
+      "Guided Setup",
     ],
   },
 ];

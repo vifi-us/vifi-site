@@ -3,7 +3,7 @@ title: "Partner marketing kit"
 description: "Logos, banners, copy, email and social templates, and links partners can use to promote ViFi."
 eyebrow: "Marketing kit"
 order: 2
-updatedAt: 2026-09-14
+updatedAt: 2026-12-27
 ---
 
 Everything here is cleared for partner use under the
@@ -42,16 +42,16 @@ Standard ad units, light and dark. Link every banner to your referral link.
 ## One-liners
 
 - ViFi answers your business phone 24/7 and sends you a recap of every call.
-- Never miss a call again: an AI phone assistant for small businesses, live in minutes.
+- Never miss a call again: an AI phone assistant for small businesses that you can test before you switch.
 - Stop losing customers to voicemail. ViFi picks up, helps, and briefs you after every call.
 
 ## Short description (about 50 words)
 
 ViFi is an AI phone assistant for small businesses. It answers every call,
 day or night, has a natural conversation with the caller, and sends you a
-summary, transcript, and recording the moment the call ends. You keep your
-number, forward your calls, and you're live in minutes. Free 7-day trial, no
-credit card.
+summary, transcript, and recording the moment the call ends. Test it
+free for 7 days, no credit card. When you're ready, activate a plan, then
+forward calls from the number you already have.
 
 ## Long description (about 150 words)
 
@@ -68,9 +68,10 @@ ends you get a briefing: a short summary, the full transcript, and a
 recording. It remembers repeat callers, so the second conversation picks up
 where the first left off.
 
-Setup is call forwarding from your existing number, so callers notice
-nothing. Plans start at $49 a month with a 7-day free trial and no credit
-card required.
+You keep your existing number. Start with a 7-day free trial, no credit card
+required, and test your agent from up to three approved phones. When you're
+ready for customer calls, activate a plan, then forward your number. Plans
+start at $49 a month.
 
 ## Email template: introduction
 
@@ -83,10 +84,10 @@ card required.
 > ViFi, an AI phone assistant that answers when you can't, helps the caller,
 > and texts you a summary of the conversation right after.
 >
-> You keep your number and just forward calls. Setup took me a few minutes.
 > There's a 7-day free trial with no card, so you can hear it take a test
-> call before deciding: {your referral link}. Subscribe through that link
-> and your first month is 50% off.
+> call before deciding: {your referral link}. Leave your business line as it
+> is while you test. If you like it, activate a plan, then forward your calls.
+> You keep your number, and your first month is 50% off through that link.
 >
 > Happy to walk you through it.
 >
@@ -100,8 +101,9 @@ card required.
 >
 > Hi {first name},
 >
-> Following up on ViFi. The fastest way to judge it is to call your own
-> number once it's forwarded and hear how it handles a real question. Most
+> Following up on ViFi. The fastest way to judge it is to call your
+> ViFi number from a phone you've approved and ask it a real question. You
+> don't need to forward your business line to try it. Most
 > owners tell me the recap after the call is the part they didn't expect to
 > care about, and now can't work without.
 >
@@ -118,25 +120,26 @@ card required.
 > with a customer? Most of those people don't leave a voicemail. They call
 > the next place. I've been using/recommending ViFi, an AI phone assistant
 > that answers 24/7, helps the caller, and sends you a summary, transcript
-> and recording after every call. You keep your number; setup is call
-> forwarding. Free 7-day trial, no card: {your referral link} — 50% off
+> and recording after every call. Test it first, and if
+> you like it, activate a plan, then forward the number you already have.
+> Free 7-day trial, no card: {your referral link} — 50% off
 > month one through that link. #smallbusiness #missedcalls
 > (affiliate link)
 
 **X / short post**
 
 > Your voicemail is where customers go to hang up. ViFi answers your
-> business line 24/7, helps the caller, and sends you the recap. Live in
-> minutes. Free trial: {your referral link} — 50% off your first month
+> business line 24/7, helps the caller, and sends you the recap. Test it
+> before you switch. Free trial: {your referral link} — 50% off your first month
 > through that link (affiliate)
 
 **Facebook group / community**
 
 > For the tradespeople here who miss calls on the job: ViFi picks up when
 > you can't, sounds natural, takes the job details, and texts you a summary
-> right after. Forward your calls and you're set. There's a 7-day free trial
-> with no card if you want to hear it yourself: {your referral link} — and
-> the first month is 50% off through that link. (I may earn a commission.)
+> right after. There's a 7-day free trial with no card, so you can test it
+> yourself first: {your referral link}. When you're ready, activate a plan,
+> then forward your calls. The first month is 50% off through that link. (I may earn a commission.)
 
 ## Talking points
 
@@ -144,7 +147,8 @@ card required.
 2. Real conversations, not a phone tree: it listens, answers questions, and takes the details.
 3. A recap after every call: summary, transcript, recording, by email and text.
 4. Remembers repeat callers.
-5. Keep your number; setup is call forwarding, live in minutes.
+5. Keep your number: test first, then activate a plan, then forward your calls.
+   The trial only answers up to three approved phones and can't transfer to a person.
 6. Plans from $49/month; 7-day free trial; no credit card; cancel anytime.
    Through your link, 50% off their first month, applied automatically.
 7. Knowledge base: upload your FAQ, price list, or website and it answers from that.

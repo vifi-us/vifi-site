@@ -37,8 +37,8 @@ export const features: Feature[] = [
   },
   {
     icon: "M13 2 3 14h9l-1 10 10-12h-9l1-10z",
-    title: "Ready in Minutes",
+    title: "Guided Setup",
     description:
-      "Forward your calls to ViFi and you're live. No hardware, no IT team, no complicated setup.",
+      "Follow the Setup Guide and make test calls first. When you're ready for customers, activate a plan, then forward your calls. No hardware needed.",
   },
 ];
