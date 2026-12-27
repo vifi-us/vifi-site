@@ -2,7 +2,7 @@
 title: "Post-Call Intelligence: Know What Happened on Every Call"
 description: "Most AI phone tools focus on answering. The real value is what you know after the call ends and how prepared you are to follow up."
 publishedAt: 2026-03-03
-updatedAt: 2026-09-21
+updatedAt: 2026-12-27
 tags: ["product", "thought-leadership"]
 ---
 
@@ -36,9 +36,9 @@ At ViFi, post-call intelligence means a complete record of every conversation:
 
 **The briefing.** A readable summary. Who called, what they need, what requires follow-up. Scan it in 30 seconds and know exactly where you stand.
 
-**The transcript.** The full word-for-word record. When you need specifics (an address, a part number, an exact description of the problem), it's all there. Searchable, shareable, permanent.
+**The transcript.** The full word-for-word record. When you need specifics (an address, a part number, an exact description of the problem), it's all there. You can search it and share it with your team.
 
-**The recording.** The actual audio. Sometimes you need to hear tone of voice, urgency, or nuance that text can't fully convey. Turn on recording and every call is available on demand.
+**The recording.** The actual audio. Sometimes you need to hear tone of voice, urgency, or nuance that text can't fully convey. Recording is on for new accounts, and you can turn it off. Recordings are kept for 90 days unless you change it.
 
 **The notification.** Delivered to your inbox the moment the call ends. You don't have to check an app or log into a dashboard. The information comes to you.
 

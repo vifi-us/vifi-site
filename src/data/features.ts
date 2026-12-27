@@ -21,7 +21,7 @@ export const features: Feature[] = [
     icon: "M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z M19 10v2a7 7 0 0 1-14 0v-2 M12 19v3",
     title: "Call Recordings",
     description:
-      "Turn on recording and listen back to any call on demand. Hear the tone, the urgency, and the details that text alone can't capture.",
+      "Recording is on for new accounts, and you can turn it off. Listen back to hear the tone, the urgency, and the details that text alone can't capture.",
   },
   {
     icon: "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9 M13.73 21a2 2 0 0 1-3.46 0",

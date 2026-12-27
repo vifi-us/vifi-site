@@ -63,7 +63,7 @@ anyone who cannot always pick up.
 When a call comes in, ViFi answers with your business name, listens, and
 responds using what you told it about your business. It captures who called,
 what they need, and how to reach them, answers common questions from your
-knowledge base, and can take messages and send texts. The moment the call
+knowledge base, and can take messages. The moment the call
 ends you get a briefing: a short summary, the full transcript, and a
 recording. It remembers repeat callers, so the second conversation picks up
 where the first left off.
@@ -145,7 +145,7 @@ start at $49 a month.
 
 1. Answers every call, 24/7, with a natural voice and the business's own greeting.
 2. Real conversations, not a phone tree: it listens, answers questions, and takes the details.
-3. A recap after every call: summary, transcript, recording, by email and text.
+3. A recap after every call: summary and transcript by email, a short recap by text, and the recording in the dashboard.
 4. Remembers repeat callers.
 5. Keep your number: test first, then activate a plan, then forward your calls.
    The trial only answers up to three approved phones and can't transfer to a person.
