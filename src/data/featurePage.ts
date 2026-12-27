@@ -2,12 +2,22 @@
 // each; secondary features render as a compact grid. Keep claims aligned
 // with what the product actually ships — see AGENTS.md content rules.
 
+import {
+  bookingCalendars,
+  bookingChanges,
+  bookingGuide,
+  bookingIcon,
+  bookingSchedulers,
+} from "./booking";
+
 export interface FeatureSpotlightData {
   eyebrow: string;
   title: string;
   description: string;
   bullets: string[];
   icon: string;
+  beta?: boolean;
+  link?: { label: string; href: string };
 }
 
 export const spotlights: FeatureSpotlightData[] = [
@@ -51,6 +61,22 @@ export const spotlights: FeatureSpotlightData[] = [
     icon: "M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z",
   },
   {
+    eyebrow: "Appointments",
+    title: "Callers book while they're on the phone",
+    description:
+      "Tell ViFi what can be booked and when. It checks your calendar, offers up to three open times, reads the details back, and books only when the caller says yes.",
+    bullets: [
+      "Your own services, each with its length and any buffer before or after",
+      "Your rules: minimum notice, how far ahead, bookings per day, and days off",
+      bookingChanges,
+      bookingCalendars,
+      bookingSchedulers,
+    ],
+    icon: bookingIcon,
+    beta: true,
+    link: bookingGuide,
+  },
+  {
     eyebrow: "Consent-based texting",
     title: "A one-time receipt when a caller asks",
     description:
@@ -77,7 +103,7 @@ export const secondaryFeatures: SecondaryFeature[] = [
     icon: "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71 M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71",
     title: "One-click integrations",
     description:
-      "Connect HubSpot, Slack, Gmail, Google Calendar, Calendly, or Square. Call summaries land where your team works, and callers can book through the calendar tools you already use.",
+      "Connect HubSpot, Slack, Gmail, Google Calendar, Outlook, Square, Cal.com, or Calendly. Call summaries land where your team works. Outlook and Cal.com are in beta, and Calendly callers get a booking link by email.",
   },
   {
     icon: "M3 3v18h18 M18 17V9 M13 17V5 M8 17v-3",
@@ -95,7 +121,7 @@ export const secondaryFeatures: SecondaryFeature[] = [
     icon: "M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z M19 10v2a7 7 0 0 1-14 0v-2 M12 19v3",
     title: "Sounds like your business",
     description:
-      "Pick a voice, write the greeting, tune the personality. Industry presets and custom instructions make the agent yours.",
+      "Pick a voice, write the greeting, and start from an industry preset. Your agent can speak English, Spanish, French, German, Italian, Portuguese, Dutch, Russian, Hindi, or Japanese. Turn on language switching and it follows the caller into any of them.",
   },
   {
     icon: "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1 1 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",

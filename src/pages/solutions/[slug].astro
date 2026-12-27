@@ -4,12 +4,14 @@ import Header from "../../components/site/Header.astro";
 import Footer from "../../components/site/Footer.astro";
 import SolutionHero from "../../components/blocks/SolutionHero.astro";
 import PainPoints from "../../components/blocks/PainPoints.astro";
+import FeatureSpotlight from "../../components/blocks/FeatureSpotlight.astro";
 import FeatureHighlights from "../../components/blocks/FeatureHighlights.astro";
 import CallScenarioGrid from "../../components/blocks/CallScenarioGrid.astro";
 import TradeSolutionLinks from "../../components/blocks/TradeSolutionLinks.astro";
 import CTABanner from "../../components/blocks/CTABanner.astro";
 import MissedCallOpportunity from "../../components/blocks/MissedCallOpportunity.astro";
 import HomeServicesDecisionPaths from "../../components/blocks/HomeServicesDecisionPaths.astro";
+import { bookingGuide, bookingIcon } from "../../data/booking";
 import { solutions } from "../../data/solutions";
 
 export function getStaticPaths() {
@@ -143,6 +145,13 @@ const structuredData = [
           />
         )
       }
+      <FeatureSpotlight
+        eyebrow="Appointments"
+        {...solution.booking}
+        icon={bookingIcon}
+        beta
+        link={bookingGuide}
+      />
       <FeatureHighlights filter={solution.relevantFeatures} />
       {
         solution.faqs && (
